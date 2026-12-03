@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-mint: mint component model.
 //!
 //! Real implementation: mint_items, events, validation, deterministic storage.
