@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-mint
 - **Description:** Mint distribution compatibility layer for SigmaOS
-- **Implementation:** Rust crate — 2 source file(s), ~98 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~373 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** clippy: bool comparison (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
