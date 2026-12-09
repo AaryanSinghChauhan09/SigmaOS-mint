@@ -231,7 +231,7 @@ mod tests {
         assert_eq!(pkgs.len(), 2);
         assert_eq!(pkgs[0].name, "firefox");
         assert_eq!(pkgs[0].candidate_version.as_deref(), Some("1:129.0-1"));
-        assert!(pkgs[0].security == false);
+        assert!(!pkgs[0].security);
     }
 
     #[test]
