@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mint-maintenance
-description: Maintain SigmaOS-mint (system): Mint distribution compatibility layer for SigmaOS
+description: "Maintain SigmaOS-mint (system): Mint distribution compatibility layer for SigmaOS"
 ---
 
 # SigmaOS-mint Maintenance & Parity Skill
