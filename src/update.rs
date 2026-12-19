@@ -1,6 +1,6 @@
-//! Linux Mint update-manager model: apt source parsing,
-//! package upgrade candidates, and refresh/upgrade workflow.
-//! Debian/apt-inspired, Mint-flavored (mintUpdate/mintupgrade).
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS update-manager model: apt source parsing, package upgrade
+//! candidates, and refresh/upgrade workflow.
 #![forbid(unsafe_code)]
 use std::collections::BTreeMap;
 
