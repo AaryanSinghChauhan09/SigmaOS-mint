@@ -61,3 +61,15 @@ Architectural and reliability patterns inspired by mature open-source components
 1. Standardize `--json` + human CLI output, deterministic exit codes, and streaming zero-alloc I/O (ripgrep/git-cliff pattern).
 2. Add comprehensive CLI integration tests covering invalid flags, stdin/stdout pipes, and non-zero failure paths.
 3. Publish shell completions, manpages, and clean `wiki/` documentation.
+
+## Debian-Edition Readiness
+
+Mint is a Debian downstream; this compat layer is part of the Debian-track
+inspiration path, not a separate base.
+
+- [ ] Map Mint-tool behaviors onto the trixie apt/dpkg authority: package
+      operations must delegate to `apt`/`dpkg`, never pacman, when running on
+      the Debian edition.
+- [ ] Document which Mint UX conventions (Update Manager cadence, driver
+      manager, login welcome) SigmaOS adopts vs deliberately diverges from,
+      citing `SigmaOS-update-manager`/`SigmaOS-mintnanny`.
