@@ -46,8 +46,8 @@ exits non-zero listing what was tried.
 
 `src/update.rs` re-implements the mintUpdate flow over APT:
 
-- `parse_sources` / `parse_source_line` — parse `deb`/`deb-src` lines from
-  `/etc/apt/sources.list` and `sources.list.d/*.list|*.sources`
+- `parse_sources` / `parse_source_line` — parse `deb`/`deb-src` one-line
+  entries (comments ignored) from sources text supplied by the caller
 - `parse_upgradable` — turn `apt list --upgradable` output into `PkgEntry`
   records with `PkgState` (`NotInstalled`, `Installed`, `Upgradable`,
   `Held`, `Available`)
