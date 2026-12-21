@@ -73,3 +73,16 @@ inspiration path, not a separate base.
 - [ ] Document which Mint UX conventions (Update Manager cadence, driver
       manager, login welcome) SigmaOS adopts vs deliberately diverges from,
       citing `SigmaOS-update-manager`/`SigmaOS-mintnanny`.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Implemented`
+- **Next milestone:** Hardware and runtime integration
+- **Test evidence:** Compiles and passes AAA unit tests
+- Declared next milestone: Hardware and runtime integration
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
