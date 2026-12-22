@@ -6,7 +6,7 @@ Mint distribution compatibility layer for SigmaOS
 
 SigmaOS-mint is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `sigmaos-mint`
 
 **Depends on:** (none)
 
