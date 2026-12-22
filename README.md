@@ -70,6 +70,6 @@ cargo fmt --check
 
 - [SigmaOS-apt](https://github.com/AaryanSinghChauhan09/SigmaOS-apt) — APT frontend/backend model this dispatches through
 - [SigmaOS-dpkg](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg) — dpkg layer under APT
-- [SigmaOS-pkgs-deb](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb) — SigmaOS Debian package repo (`trixie-sigmaos`)
+- [SigmaOS-pkgs-deb](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb) — SigmaOS Debian package repo (`trixie-sigmaos`) — SigmaOS Debian binary overlay repository tooling: reprepro trixie-sigmaos suite layout, signed .deb publish pipeline, and dpkg-deb validation
 - [SigmaOS-update](https://github.com/AaryanSinghChauhan09/SigmaOS-update) — fleet update orchestration
 - [SigmaOS-backup-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-backup-manager) — backup domain `mintbackup`/`timeshift` map onto
