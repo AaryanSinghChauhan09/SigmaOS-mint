@@ -4,6 +4,8 @@ use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
 
+/// System administration & boot/hosts policy planner (`mintsysadm` parity).
+pub mod sysadm;
 /// Mint update-manager model: apt sources, upgrade candidates, actions.
 pub mod update;
 
